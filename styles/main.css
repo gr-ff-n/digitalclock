@@ -1,0 +1,63 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    font-family: monospace;
+}
+
+header {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 20px;
+    border-bottom: 2px solid black;
+}
+
+header img {
+    max-width: 30px;
+}
+
+main {
+    flex-grow: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.digitalclock {
+    display: flex;
+    gap: 5px;
+    font-size: 300%;
+    background-color: gainsboro;
+    padding: 10px 20px;
+}
+
+footer {
+    text-align: center;
+    padding-bottom: 10px;
+}
+
+@media only screen and (max-width: 479px) {
+    #c1, #c2 {
+        display: none;
+    }
+
+    .digitalclock {
+        flex-direction: column;
+        font-size: 400%;
+    }
+
+    .digitalclock h3 {
+        text-align: center;
+    }
+
+    #hour, #min {
+        border-bottom: 4px solid gray;
+    }
+}
